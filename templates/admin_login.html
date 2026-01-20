@@ -1,0 +1,22 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="page-card">
+  <h1>Admin Login</h1>
+
+  {% with messages = get_flashed_messages(with_categories=true) %} {% if
+  messages %} {% for category, message in messages %}
+  <div class="flash-success">{{ message }}</div>
+  {% endfor %} {% endif %} {% endwith %}
+
+  <form method="POST">
+    <label>Username</label>
+    <input type="text" name="username" required />
+
+    <label>Password</label>
+    <input type="password" name="password" required />
+
+    <input type="submit" value="Login" />
+  </form>
+</div>
+
+{% endblock %}

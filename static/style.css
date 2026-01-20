@@ -1,0 +1,704 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+  background: #ffffff;
+  color: #000;
+  animation: pageFade 0.8s ease-in-out;
+}
+
+/* PAGE LOAD ANIMATION */
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   HERO HEADER
+========================= */
+.hero-header {
+  background: linear-gradient(to right, #2c3e50, #4ca1af);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-header h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.hero-header p {
+  font-size: 20px;
+  color: #f0f0f0;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+.navbar {
+  background: #1f2f3a;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 18px 0;
+}
+
+.navbar a {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 12px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar a:hover {
+  color: #4ca1af;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+main {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+.welcome h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.welcome p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* =========================
+   PAGE CARD (ABOUT, CONTACT, ETC.)
+========================= */
+.page-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 12px;
+  animation: slideUp 0.8s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-card h1 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.page-card p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  margin-top: 80px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .hero-header h1 {
+    font-size: 36px;
+  }
+
+  .navbar {
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+}
+/* =========================
+   PRAYER DASHBOARD
+========================= */
+.prayer-card {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.6s ease;
+}
+
+.prayer-card h3 {
+  font-family: "Playfair Display", serif;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.prayer-text {
+  font-size: 18px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.prayer-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+}
+/* ---------- HERO SECTION ---------- */
+.hero {
+  height: 85vh;
+  background: url("/static/church-bg.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.65);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-title {
+  font-family: Impact, sans-serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  animation: fadeDown 1s ease;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin: 15px 0 30px;
+  opacity: 0.9;
+}
+.hero-content {
+  text-align: center;
+  animation: fadeSlide 1.2s ease-out;
+}
+
+/* ---------- BUTTONS ---------- */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: gold;
+  color: black;
+}
+
+.btn.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* ---------- CONTENT SECTIONS ---------- */
+.home-section {
+  padding: 70px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.home-section h2 {
+  font-family: Impact, sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* ---------- CARDS ---------- */
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px 20px 80px;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card h3 {
+  font-family: Impact, sans-serif;
+  margin-bottom: 10px;
+}
+
+/* ---------- ANIMATIONS ---------- */
+.fade-in {
+  animation: fadeIn 1s ease;
+}
+
+.slide-up {
+  animation: slideUp 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+/* Header */
+.site-header {
+  background: #0b1c2d;
+  padding: 15px 30px;
+}
+
+/* Logo area */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.logo {
+  width: 200px;
+  height: auto;
+  margin-bottom: 0px;
+  animation: fadeIn 1s ease-in;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0px;
+}
+
+/* Navbar */
+.navbar {
+  margin-top: 10px;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Impact, Arial Black, sans-serif;
+  letter-spacing: 1px;
+}
+
+.navbar a:hover {
+  color: gold;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background: url("../images/home-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero-overlay p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+  background: gold;
+  color: black;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #ffd700;
+}
+
+/* Footer */
+.footer {
+  background: #0b1c2d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+.church-name {
+  font-family: "Playfair Display", serif;
+  font-size: 50px;
+  font-weight: 700;
+  color: gold;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-top: 0;
+}
+.church-motto {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: #f0f0f0;
+  margin-top: 6px;
+  letter-spacing: 0.5px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 4px;
+}
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Home Info Section */
+.info-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 80px 30px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* Cards */
+.info-card {
+  background: white;
+  padding: 10px 5px;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeSlide 1s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Headings */
+.info-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #0b1c2d;
+}
+
+/* Card Text */
+.info-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+/* INFO CARDS UNDER HERO */
+.info-cards {
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  background: white;
+  color: #0b1c2d;
+  padding: 25px 30px;
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.info-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.hero-logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+.hero {
+  min-height: 100vh; /* FULL SCREEN HEIGHT */
+  background-color: #6b6b6b; /* your current background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+.hero-overlay {
+  animation: fadeUp 1s ease-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* CLEAR NAVIGATION FONT */
+.navbar a {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+/* =========================
+   INFO CARDS → BUTTON STYLE
+========================= */
+.info-card {
+  width: 260px; /* long width */
+  height: 120px; /* short height */
+  padding: 12px 16px; /* compact padding */
+  border-radius: 20px; /* softer corners */
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering */
+  align-items: center; /* horizontal centering */
+  text-align: center; /* center text */
+}
+
+/* Title smaller and tighter */
+.info-card h3 {
+  font-size: 16px;
+  margin: 0 0 2px 0; /* reduced space below title */
+}
+
+/* Text smaller and tighter */
+.info-card p {
+  font-size: 13px;
+  line-height: 1.1; /* reduce spacing between lines */
+  margin: 0; /* remove extra margin */
+}
+
+/* Cards layout without centering */
+.info-cards {
+  display: flex;
+  gap: 12px; /* tighter gap between cards */
+  justify-content: flex-start;
+  flex-wrap: wrap; /* allow multiple rows */
+}
+/* REMOVE LINK STYLES */
+.info-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BUTTON-LIKE INTERACTION */
+.info-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  background: #0b1c2d;
+}
+
+.info-card:hover h3,
+.info-card:hover p {
+  color: #ffffff;
+}
+/* ICONS IN BUTTON CARDS */
+.info-icon {
+  font-size: 28px;
+  color: #0b1c2d;
+  margin-bottom: 10px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.info-card:hover .info-icon {
+  color: gold;
+  transform: scale(1.15);
+}
+/* =========================
+   BIBLE VERSE STRIP
+========================= */
+.verse-strip {
+  margin-top: 60px;
+  padding: 40px 25px;
+  background: linear-gradient(to right, #0b1c2d, #1c3a57);
+  text-align: center;
+  border-radius: 18px;
+  animation: fadeUp 1s ease;
+}
+
+.verse-text {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  color: #ffffff;
+  max-width: 900px;
+  margin: 0 auto 12px;
+  line-height: 1.6;
+}
+
+.verse-ref {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  color: gold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+/* =========================
+   SOCIAL MEDIA LINKS
+========================= */
+.social-links {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-links a {
+  width: 45px;
+  height: 45px;
+  background: #0b1c2d;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background: gold;
+  color: #000;
+  transform: translateY(-4px) scale(1.1);
+}

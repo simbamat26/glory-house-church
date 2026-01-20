@@ -1,0 +1,29 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="page-card">
+  <h1>Prayer Requests Dashboard</h1>
+  <p>Below are submitted prayer requests.</p>
+
+  {% if prayers %} {% for prayer in prayers %}
+  <div class="prayer-card">
+    <h3>{{ prayer.category }}</h3>
+
+    <p class="prayer-text">{{ prayer.request }}</p>
+
+    <div class="prayer-meta">
+      <span>
+        <strong>Name:</strong>
+        {{ prayer.name if prayer.name else "Anonymous" }}
+      </span>
+      <span>
+        <strong>Submitted:</strong>
+        {{ prayer.timestamp }}
+      </span>
+    </div>
+  </div>
+  {% endfor %} {% else %}
+  <p>No prayer requests submitted yet.</p>
+  {% endif %}
+</div>
+
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="page-card">
+  <h1>Prayer Request</h1>
+  <p>Please submit your prayer request below. We are standing with you.</p>
+
+  {% with messages = get_flashed_messages(with_categories=true) %} {% if
+  messages %} {% for category, message in messages %}
+  <div class="flash-success">{{ message }}</div>
+  {% endfor %} {% endif %} {% endwith %}
+
+  <form method="POST">
+    {{ form.hidden_tag() }}
+
+    <label>Name (optional)</label>
+    {{ form.name }}
+
+    <label>Email (optional)</label>
+    {{ form.email }}
+
+    <label>Category</label>
+    {{ form.category }}
+
+    <label>Your Prayer Request</label>
+    {{ form.request }} {{ form.submit }}
+  </form>
+</div>
+
+{% endblock %}

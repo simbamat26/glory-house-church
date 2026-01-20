@@ -1,0 +1,58 @@
+{% extends "base.html" %} {% block content %}
+
+<section class="hero">
+  <div class="hero-overlay">
+    <!-- SMALL LOGO -->
+    <img
+      src="{{ url_for('static', filename='images/logo.png') }}"
+      alt="Glory House Logo"
+      class="hero-logo"
+    />
+
+    <h2>Welcome to Glory House</h2>
+    <p>
+      A place of worship, prayer, and transformation.<br />
+      Come experience God’s glory with us.
+    </p>
+
+    <a href="{{ url_for('prayer_request') }}" class="btn">
+      Submit a Prayer Request
+    </a>
+
+    <!-- INFO CARDS / BUTTONS -->
+    <div class="info-cards">
+      <div class="info-card">
+        <i class="fa-solid fa-clock info-icon"></i>
+        <h3>Service Times</h3>
+        <p><strong>Sunday Worship:</strong><br />9:00 AM</p>
+        <p><strong>Midweek Service:</strong><br />Wednesday – 6:30 PM</p>
+      </div>
+
+      <div class="info-card">
+        <i class="fa-solid fa-location-dot info-icon"></i>
+        <h3>Location</h3>
+        <p>
+          Glory House International Church<br />
+          123 Faith Avenue<br />
+          Mutare, Zimbabwe
+        </p>
+      </div>
+
+      <div class="info-card">
+        <i class="fa-solid fa-phone info-icon"></i>
+        <h3>Get In Touch</h3>
+        <p>📞 +27740926621</p>
+        <p>✉️ info@gloryhousechurch.org</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- BIBLE VERSE STRIP -->
+<section class="verse-strip">
+  <p class="verse-text">
+    “For where two or three gather in my name, there am I with them.”
+  </p>
+  <span class="verse-ref">— Matthew 18:20</span>
+</section>
+
+{% endblock %}

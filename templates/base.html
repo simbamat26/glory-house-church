@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Glory House International Church</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Header / Logo -->
+    <header class="site-header">
+      <div class="logo-container">
+        <img
+          src="{{ url_for('static', filename='images/logo.png') }}"
+          alt="Glory House International Church Logo"
+          class="logo"
+        />
+
+        <h1 class="church-name">Glory House International Church</h1>
+        <p class="church-motto">A Place of Worship,Payer and Transformstion</p>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="navbar">
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('about') }}">About</a>
+        <a href="{{ url_for('sermons') }}">Sermons</a>
+        <a href="{{ url_for('contact') }}">Contact</a>
+        <a href="{{ url_for('prayer_request') }}">Prayer</a>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      </nav>
+    </header>
+
+    <!-- Page Content -->
+    <main class="content">{% block content %}{% endblock %}</main>
+    <div class="social-links">
+      <a
+        href="https://www.facebook.com/Simbamatongz"
+        target="_blank"
+        aria-label="Facebook"
+      >
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <a
+        href="https://www.youtube.com/@simbarashematongo3818"
+        target="_blank"
+        aria-label="YouTube"
+      >
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; {{ datetime.now().year }} Glory House International Church</p>
+    </footer>
+  </body>
+</html>
